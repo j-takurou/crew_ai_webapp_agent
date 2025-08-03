@@ -1,0 +1,3 @@
+workdir/**
+.env
+__pycache__/
